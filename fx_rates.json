@@ -1,0 +1,33 @@
+{
+    "metadata": {
+        "fetch_time": "2026-05-31 15:31:45 +03",
+        "tcmb_report_date": "25.05.2026",
+        "is_data_fresh": false,
+        "source": "TCMB Official XML",
+        "warning": "DİKKAT: TCMB bugün (2026-05-31) rapor yayınlamamış. Gösterilen veriler 6 gün öncesine (25.05.2026) aittir."
+    },
+    "currencies": {
+        "USD": {
+            "name_tr": "ABD DOLARI",
+            "buying": 45.5993,
+            "selling": 45.782,
+            "spread": 0.1827,
+            "unit": 1
+        },
+        "EUR": {
+            "name_tr": "EURO",
+            "buying": 53.0852,
+            "selling": 53.2979,
+            "spread": 0.2127,
+            "unit": 1
+        },
+        "TRY": {
+            "name_tr": "TÜRK LİRASI",
+            "buying": 1.0,
+            "selling": 1.0,
+            "spread": 0.0,
+            "unit": 1,
+            "note": "Referans Para Birimi"
+        }
+    }
+}

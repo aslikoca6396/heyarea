@@ -1,0 +1,15 @@
+# TCMB Döviz Kuru Scripti - Cron Job Örneği
+# 
+# Bu script her iş günü saat 15:30'da otomatik olarak çalışır.
+# Cron'u düzenlemek için: crontab -e
+#
+# Aşağıdaki satırı crontab dosyanıza ekleyin:
+
+# Her iş günü (Pazartesi-Cuma) saat 15:30'da çalıştır
+30 15 * * 1-5 cd /workspace && /usr/local/bin/python doviz_kuru.py >> /workspace/doviz_log.txt 2>&1
+
+# Alternatif: Her gün saat 15:30'da çalıştır (hafta sonu dahil)
+# 30 15 * * * cd /workspace && /usr/local/bin/python doviz_kuru.py >> /workspace/doviz_log.txt 2>&1
+
+# Not: Python yolunu kontrol etmek için: which python3
+# Log dosyasını görüntülemek için: tail -f /workspace/doviz_log.txt
