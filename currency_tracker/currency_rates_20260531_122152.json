@@ -1,0 +1,41 @@
+{
+  "USD": {
+    "tcmb_buying": 45.6312,
+    "tcmb_selling": 45.7134,
+    "market_buying": 45.65,
+    "market_selling": 45.8,
+    "spread_difference": 0.08659999999999712,
+    "fetch_time": "2026-05-31 12:21:52",
+    "tcmb_update_date": "31.05.2026",
+    "sources": [
+      "TCMB",
+      "Bloomberg"
+    ]
+  },
+  "EUR": {
+    "tcmb_buying": 53.1224,
+    "tcmb_selling": 53.2181,
+    "market_buying": 53.15,
+    "market_selling": 53.32,
+    "spread_difference": 0.10190000000000055,
+    "fetch_time": "2026-05-31 12:21:52",
+    "tcmb_update_date": "31.05.2026",
+    "sources": [
+      "TCMB",
+      "Bloomberg"
+    ]
+  },
+  "GBP": {
+    "tcmb_buying": 61.4571,
+    "tcmb_selling": 61.7775,
+    "market_buying": 61.5,
+    "market_selling": 61.9,
+    "spread_difference": 0.12249999999999517,
+    "fetch_time": "2026-05-31 12:21:52",
+    "tcmb_update_date": "31.05.2026",
+    "sources": [
+      "TCMB",
+      "Bloomberg"
+    ]
+  }
+}
